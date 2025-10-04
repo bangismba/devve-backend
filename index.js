@@ -183,4 +183,8 @@ app.get("/", (req, res) => {
   res.send("🚀 Backend API is running...");
 });
 
-app.listen(PORT, () => console.log(`Backend running on http://localhost:${PORT}`));
+app.listen(PORT, () => {
+  console.log(`🚀 Backend running on port ${PORT}`);
+  console.log(`🌍 Live URL: ${process.env.RENDER_EXTERNAL_URL || 'http://localhost:' + PORT}`);
+});
+
